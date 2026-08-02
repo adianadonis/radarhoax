@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model besar sebaiknya di-host terpisah (Hugging Face Hub / Git LFS),
+# bukan di-push langsung ke git jika ukurannya besar.
+# Hapus baris di bawah ini jika kamu memang ingin commit model ke repo.
+model/hoaxmodel/*.bin
+model/hoaxmodel/*.safetensors
